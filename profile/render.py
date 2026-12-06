@@ -67,7 +67,7 @@ CFG = dict(
     rings=[  # 3 rings x 12 tools (simple-icons slugs in icons.json)
         ("LANGUAGES & WEB", "#FF8A3D", ["python",  "javascript", "typescript", "scala",  "html5",  "tailwindcss"]),
         ("BACKEND & DATA", "#8FD694", [ "fastapi",  "nodedotjs", "express", "react", "postgresql", "mysql", "mongodb", "redis", "apachespark"]),
-        ("GENAI & DEVOPS", "#FFD45C", ["anthropic", "langchain", "huggingface", "agentic ai" "pandas", "docker","git", "githubactions", "linux", "postman"]),
+        ("GENAI & DEVOPS", "#FFD45C", ["anthropic", "langchain", "huggingface", "agentic ai","pandas", "docker","git", "githubactions", "linux", "postman"]),
     ],
     orbit=["python", "openjdk", "javascript", "scala", "apachespark", "react", "docker", "anthropic"],
 )
