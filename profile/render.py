@@ -64,10 +64,10 @@ CFG = dict(
         dict(name="GeeksforGeeks", slug="geeksforgeeks", url="https://www.geeksforgeeks.org/profile/kd743r0rx"),
         # dict(name="HackerRank", slug="hackerrank", url="https://www.hackerrank.com/profile/krishTheCoderBoy"),
     ],
-    rings=[  # 3 rings x 12 tools (simple-icons slugs in icons.json)
-        ("LANGUAGES & WEB", "#FF8A3D", ["python",  "javascript", "typescript", "scala",  "html5",  "tailwindcss"]),
-        ("BACKEND & DATA", "#8FD694", [ "fastapi",  "nodedotjs", "express", "react", "postgresql", "mysql", "mongodb", "redis", "apachespark"]),
-        ("GENAI & DEVOPS", "#FFD45C", ["anthropic", "langchain", "huggingface", "agentic ai","pandas", "docker","git", "githubactions", "linux", "postman"]),
+        rings=[  # 3 rings of tools (names must exist in icons.json)
+        ("LANGUAGES & WEB", "#FF8A3D", ["python", "openjdk", "javascript", "typescript", "scala", "html5", "tailwindcss", "react", "nodedotjs", "express"]),
+        ("BACKEND & DATA", "#8FD694", ["fastapi", "flask", "springboot", "postgresql", "mysql", "mongodb", "redis", "apachekafka", "apachespark", "graphql"]),
+        ("AGENTIC AI & DEVOPS", "#FFD45C", ["anthropic", "langchain", "huggingface", "pytorch", "pandas", "docker", "kubernetes", "git", "githubactions", "linux"]),
     ],
     orbit=["python", "openjdk", "javascript", "scala", "apachespark", "react", "docker", "anthropic"],
 )
@@ -694,7 +694,7 @@ def card_stack(d):
     for _, _, slugs in CFG["rings"]:
         for s in slugs:
             ball(c, s, 34)
-    c.add(c.t(48, 64, "Tech Stack", 34, "b8") + c.t(1232, 60, "36 tools · 3 rings", 14, "m", MUTED, "end"))
+    c.add(c.t(48, 64, "Tech Stack", 34, "b8") + c.t(1232, 60, f"{sum(len(r[2]) for r in CFG['rings'])} tools · 3 rings", 14, "m", MUTED, "end"))
 
     def pos(ri, phi, k):
         T = math.radians(tilts[ri])
